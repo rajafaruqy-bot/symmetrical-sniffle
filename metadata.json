@@ -1,0 +1,6 @@
+{
+  "name": "Admin CMS",
+  "description": "A premium minimalist offline-first mobile Admin CMS for affiliate product catalog management with bulk CSV import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
